@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Animaciones de scroll
     function handleScrollAnimations() {
-        const cards = document.querySelectorAll('.intro-card, .activity-card, .analysis-card, .phase-card, .reflection-card');
+        const cards = document.querySelectorAll('.intro-card, .activity-card, .analysis-card, .phase-card, .reflection-card, .cineforo-card, .summary-card, .favorite-card');
         
         cards.forEach(card => {
             const cardTop = card.getBoundingClientRect().top;
@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Inicializar estilos para animaciones
     function initializeAnimations() {
-        const cards = document.querySelectorAll('.intro-card, .activity-card, .analysis-card, .phase-card, .reflection-card');
+        const cards = document.querySelectorAll('.intro-card, .activity-card, .analysis-card, .phase-card, .reflection-card, .cineforo-card, .summary-card, .favorite-card');
         
         cards.forEach(card => {
             card.style.opacity = '0';
@@ -200,6 +200,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 actividades: document.querySelector('#actividades').innerHTML,
                 prueba: document.querySelector('#prueba').innerHTML,
                 proyecto: document.querySelector('#proyecto').innerHTML,
+                cineforo: document.querySelector('#cineforo').innerHTML,
                 reflexion: document.querySelector('#reflexion').innerHTML
             }
         };
